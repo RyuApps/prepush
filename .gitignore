@@ -1,0 +1,24 @@
+# Go build artifacts
+/prepush
+/dist/
+/build/
+*.exe
+*.test
+*.out
+
+# Go module cache
+go.sum.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# prepush's own runtime files (when dogfooding)
+.prepush/session.json
+.prepush/bypass.log
